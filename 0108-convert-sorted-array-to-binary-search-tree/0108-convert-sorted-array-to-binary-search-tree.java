@@ -1,17 +1,18 @@
 class Solution {
     public TreeNode sortedArrayToBST(int[] nums) {
-        if (nums.length == 0)
+        return build(nums, 0, nums.length - 1);
+    }
+
+    TreeNode build(int[] nums, int low, int high) {
+        if (low > high)
             return null;
 
-        int mid = nums.length / 2;
+        int mid = low + (high - low) / 2;
 
         TreeNode root = new TreeNode(nums[mid]);
 
-        root.left = sortedArrayToBST(
-            Arrays.copyOfRange(nums, 0, mid));
-
-        root.right = sortedArrayToBST(
-            Arrays.copyOfRange(nums, mid + 1, nums.length));
+        root.left = build(nums, low, mid - 1);
+        root.right = build(nums, mid + 1, high);
 
         return root;
     }
