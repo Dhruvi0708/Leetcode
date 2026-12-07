@@ -51,6 +51,7 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0997-find-the-town-judge](https://github.com/Dhruvi0708/Leetcode/tree/master/0997-find-the-town-judge) |
 ## Sorting
 |  |
 | ------- |
@@ -67,6 +68,7 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0997-find-the-town-judge](https://github.com/Dhruvi0708/Leetcode/tree/master/0997-find-the-town-judge) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -90,6 +92,7 @@ My accepted Java solutions for LeetCode problems.
 ## Graph Theory
 |  |
 | ------- |
+| [0997-find-the-town-judge](https://github.com/Dhruvi0708/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/Dhruvi0708/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Dhruvi0708/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
