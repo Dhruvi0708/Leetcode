@@ -22,6 +22,7 @@ My accepted Java solutions for LeetCode problems.
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Dhruvi0708/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Dhruvi0708/Leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/Dhruvi0708/Leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/Dhruvi0708/Leetcode/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/Dhruvi0708/Leetcode/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -43,6 +44,7 @@ My accepted Java solutions for LeetCode problems.
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Dhruvi0708/Leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/Dhruvi0708/Leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/Dhruvi0708/Leetcode/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/Dhruvi0708/Leetcode/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -72,6 +74,7 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/Dhruvi0708/Leetcode/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/Dhruvi0708/Leetcode/tree/master/0733-flood-fill) |
 | [0997-find-the-town-judge](https://github.com/Dhruvi0708/Leetcode/tree/master/0997-find-the-town-judge) |
@@ -94,6 +97,7 @@ My accepted Java solutions for LeetCode problems.
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Dhruvi0708/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
@@ -104,6 +108,7 @@ My accepted Java solutions for LeetCode problems.
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/Dhruvi0708/Leetcode/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/Dhruvi0708/Leetcode/tree/master/0733-flood-fill) |
 <!---LeetCode Topics End-->
