@@ -25,6 +25,7 @@ My accepted Java solutions for LeetCode problems.
 | [0199-binary-tree-right-side-view](https://github.com/Dhruvi0708/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/Dhruvi0708/Leetcode/tree/master/0463-island-perimeter) |
+| [0684-redundant-connection](https://github.com/Dhruvi0708/Leetcode/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Dhruvi0708/Leetcode/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Dhruvi0708/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -47,6 +48,7 @@ My accepted Java solutions for LeetCode problems.
 | [0199-binary-tree-right-side-view](https://github.com/Dhruvi0708/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/Dhruvi0708/Leetcode/tree/master/0463-island-perimeter) |
+| [0684-redundant-connection](https://github.com/Dhruvi0708/Leetcode/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Dhruvi0708/Leetcode/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Dhruvi0708/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -100,10 +102,12 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
+| [0684-redundant-connection](https://github.com/Dhruvi0708/Leetcode/tree/master/0684-redundant-connection) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Dhruvi0708/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
+| [0684-redundant-connection](https://github.com/Dhruvi0708/Leetcode/tree/master/0684-redundant-connection) |
 | [0997-find-the-town-judge](https://github.com/Dhruvi0708/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/Dhruvi0708/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Dhruvi0708/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
