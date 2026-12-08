@@ -109,6 +109,7 @@ My accepted Java solutions for LeetCode problems.
 | [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
 | [0684-redundant-connection](https://github.com/Dhruvi0708/Leetcode/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
+| [1061-lexicographically-smallest-equivalent-string](https://github.com/Dhruvi0708/Leetcode/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Dhruvi0708/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
@@ -128,6 +129,7 @@ My accepted Java solutions for LeetCode problems.
 | ------- |
 | [0127-word-ladder](https://github.com/Dhruvi0708/Leetcode/tree/master/0127-word-ladder) |
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
+| [1061-lexicographically-smallest-equivalent-string](https://github.com/Dhruvi0708/Leetcode/tree/master/1061-lexicographically-smallest-equivalent-string) |
 ## Bidirectional Search
 |  |
 | ------- |
