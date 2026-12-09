@@ -89,6 +89,7 @@ My accepted Java solutions for LeetCode problems.
 | [0733-flood-fill](https://github.com/Dhruvi0708/Leetcode/tree/master/0733-flood-fill) |
 | [0997-find-the-town-judge](https://github.com/Dhruvi0708/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1436-destination-city](https://github.com/Dhruvi0708/Leetcode/tree/master/1436-destination-city) |
+| [2923-find-champion-i](https://github.com/Dhruvi0708/Leetcode/tree/master/2923-find-champion-i) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -127,6 +128,7 @@ My accepted Java solutions for LeetCode problems.
 | [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/Dhruvi0708/Leetcode/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/Dhruvi0708/Leetcode/tree/master/0733-flood-fill) |
+| [2923-find-champion-i](https://github.com/Dhruvi0708/Leetcode/tree/master/2923-find-champion-i) |
 ## String
 |  |
 | ------- |
