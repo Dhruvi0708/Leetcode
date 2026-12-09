@@ -1,20 +1,36 @@
 class Solution {
     public int findTheCity(int n, int[][] edges, int distanceThreshold) {
-        List<List<int[]>> adj = new ArrayList<>();
+        int[][] dist = new int[n][n];
 
-        for (int i = 0; i < n; i++)
-            adj.add(new ArrayList<>());
+        for (int i = 0; i < n; i++) {
+            Arrays.fill(dist[i], 1000000000);
+            dist[i][i] = 0;
+        }
 
-        for (int[] e : edges) {
-            adj.get(e[0]).add(new int[]{e[1], e[2]});
-            adj.get(e[1]).add(new int[]{e[0], e[2]});
+        for (int[] edge : edges) {
+            dist[edge[0]][edge[1]] = edge[2];
+            dist[edge[1]][edge[0]] = edge[2];
+        }
+
+        for (int k = 0; k < n; k++) {
+            for (int i = 0; i < n; i++) {
+                for (int j = 0; j < n; j++) {
+                    dist[i][j] = Math.min(dist[i][j],
+                                         dist[i][k] + dist[k][j]);
+                }
+            }
         }
 
         int ans = -1;
         int min = n;
 
         for (int i = 0; i < n; i++) {
-            int count = dijkstra(i, n, adj, distanceThreshold);
+            int count = 0;
+
+            for (int j = 0; j < n; j++) {
+                if (i != j && dist[i][j] <= distanceThreshold)
+                    count++;
+            }
 
             if (count <= min) {
                 min = count;
@@ -23,44 +39,5 @@ class Solution {
         }
 
         return ans;
-    }
-
-    int dijkstra(int src, int n, List<List<int[]>> adj, int threshold) {
-        int[] dist = new int[n];
-        Arrays.fill(dist, Integer.MAX_VALUE);
-
-        PriorityQueue<int[]> pq =
-            new PriorityQueue<>((a, b) -> Integer.compare(a[1], b[1]));
-
-        dist[src] = 0;
-        pq.offer(new int[]{src, 0});
-
-        while (!pq.isEmpty()) {
-            int[] curr = pq.poll();
-            int u = curr[0];
-            int d = curr[1];
-
-            if (d > dist[u])
-                continue;
-
-            for (int[] edge : adj.get(u)) {
-                int v = edge[0];
-                int w = edge[1];
-
-                if (d + w < dist[v] && d + w <= threshold) {
-                    dist[v] = d + w;
-                    pq.offer(new int[]{v, dist[v]});
-                }
-            }
-        }
-
-        int count = 0;
-
-        for (int i = 0; i < n; i++) {
-            if (i != src && dist[i] <= threshold)
-                count++;
-        }
-
-        return count;
     }
 }
