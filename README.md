@@ -65,6 +65,7 @@ My accepted Java solutions for LeetCode problems.
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0997-find-the-town-judge](https://github.com/Dhruvi0708/Leetcode/tree/master/0997-find-the-town-judge) |
+| [1436-destination-city](https://github.com/Dhruvi0708/Leetcode/tree/master/1436-destination-city) |
 ## Sorting
 |  |
 | ------- |
@@ -87,6 +88,7 @@ My accepted Java solutions for LeetCode problems.
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Dhruvi0708/Leetcode/tree/master/0733-flood-fill) |
 | [0997-find-the-town-judge](https://github.com/Dhruvi0708/Leetcode/tree/master/0997-find-the-town-judge) |
+| [1436-destination-city](https://github.com/Dhruvi0708/Leetcode/tree/master/1436-destination-city) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -131,6 +133,7 @@ My accepted Java solutions for LeetCode problems.
 | [0127-word-ladder](https://github.com/Dhruvi0708/Leetcode/tree/master/0127-word-ladder) |
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/Dhruvi0708/Leetcode/tree/master/1061-lexicographically-smallest-equivalent-string) |
+| [1436-destination-city](https://github.com/Dhruvi0708/Leetcode/tree/master/1436-destination-city) |
 ## Bidirectional Search
 |  |
 | ------- |
