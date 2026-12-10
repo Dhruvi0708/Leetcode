@@ -91,6 +91,7 @@ My accepted Java solutions for LeetCode problems.
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/Dhruvi0708/Leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Dhruvi0708/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/Dhruvi0708/Leetcode/tree/master/0463-island-perimeter) |
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
@@ -182,6 +183,7 @@ My accepted Java solutions for LeetCode problems.
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/Dhruvi0708/Leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Dhruvi0708/Leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Data Stream
 |  |
