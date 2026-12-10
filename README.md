@@ -89,6 +89,7 @@ My accepted Java solutions for LeetCode problems.
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Dhruvi0708/Leetcode/tree/master/0078-subsets) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Dhruvi0708/Leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
@@ -189,4 +190,12 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Dhruvi0708/Leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Dhruvi0708/Leetcode/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Dhruvi0708/Leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
