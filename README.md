@@ -90,6 +90,7 @@ My accepted Java solutions for LeetCode problems.
 ## Array
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Dhruvi0708/Leetcode/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/Dhruvi0708/Leetcode/tree/master/0078-subsets) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
@@ -158,6 +159,7 @@ My accepted Java solutions for LeetCode problems.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Dhruvi0708/Leetcode/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/Dhruvi0708/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Dhruvi0708/Leetcode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Shortest Path
@@ -204,5 +206,6 @@ My accepted Java solutions for LeetCode problems.
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Dhruvi0708/Leetcode/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/Dhruvi0708/Leetcode/tree/master/0435-non-overlapping-intervals) |
 <!---LeetCode Topics End-->
