@@ -75,6 +75,7 @@ My accepted Java solutions for LeetCode problems.
 ## Sorting
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/Dhruvi0708/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Search Tree
@@ -94,6 +95,7 @@ My accepted Java solutions for LeetCode problems.
 | [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Dhruvi0708/Leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Dhruvi0708/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
+| [0435-non-overlapping-intervals](https://github.com/Dhruvi0708/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0463-island-perimeter](https://github.com/Dhruvi0708/Leetcode/tree/master/0463-island-perimeter) |
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Dhruvi0708/Leetcode/tree/master/0733-flood-fill) |
@@ -156,6 +158,7 @@ My accepted Java solutions for LeetCode problems.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/Dhruvi0708/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Dhruvi0708/Leetcode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Shortest Path
 |  |
@@ -198,4 +201,8 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Dhruvi0708/Leetcode/tree/master/0078-subsets) |
+## Greedy
+|  |
+| ------- |
+| [0435-non-overlapping-intervals](https://github.com/Dhruvi0708/Leetcode/tree/master/0435-non-overlapping-intervals) |
 <!---LeetCode Topics End-->
