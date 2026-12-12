@@ -107,6 +107,7 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0191-number-of-1-bits](https://github.com/Dhruvi0708/Leetcode/tree/master/0191-number-of-1-bits) |
 ## Stack
 |  |
 | ------- |
@@ -203,6 +204,7 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Dhruvi0708/Leetcode/tree/master/0078-subsets) |
+| [0191-number-of-1-bits](https://github.com/Dhruvi0708/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Dhruvi0708/Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
 ## Greedy
 |  |
