@@ -80,6 +80,7 @@ My accepted Java solutions for LeetCode problems.
 | [0435-non-overlapping-intervals](https://github.com/Dhruvi0708/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1268-search-suggestions-system](https://github.com/Dhruvi0708/Leetcode/tree/master/1268-search-suggestions-system) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -90,6 +91,7 @@ My accepted Java solutions for LeetCode problems.
 | [0700-search-in-a-binary-search-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Dhruvi0708/Leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1268-search-suggestions-system](https://github.com/Dhruvi0708/Leetcode/tree/master/1268-search-suggestions-system) |
 ## Array
 |  |
 | ------- |
@@ -105,6 +107,7 @@ My accepted Java solutions for LeetCode problems.
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Dhruvi0708/Leetcode/tree/master/0733-flood-fill) |
 | [0997-find-the-town-judge](https://github.com/Dhruvi0708/Leetcode/tree/master/0997-find-the-town-judge) |
+| [1268-search-suggestions-system](https://github.com/Dhruvi0708/Leetcode/tree/master/1268-search-suggestions-system) |
 | [1436-destination-city](https://github.com/Dhruvi0708/Leetcode/tree/master/1436-destination-city) |
 | [2923-find-champion-i](https://github.com/Dhruvi0708/Leetcode/tree/master/2923-find-champion-i) |
 ## Divide and Conquer
@@ -156,6 +159,7 @@ My accepted Java solutions for LeetCode problems.
 | [0127-word-ladder](https://github.com/Dhruvi0708/Leetcode/tree/master/0127-word-ladder) |
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/Dhruvi0708/Leetcode/tree/master/1061-lexicographically-smallest-equivalent-string) |
+| [1268-search-suggestions-system](https://github.com/Dhruvi0708/Leetcode/tree/master/1268-search-suggestions-system) |
 | [1436-destination-city](https://github.com/Dhruvi0708/Leetcode/tree/master/1436-destination-city) |
 ## Bidirectional Search
 |  |
@@ -196,6 +200,7 @@ My accepted Java solutions for LeetCode problems.
 | ------- |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Dhruvi0708/Leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Dhruvi0708/Leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1268-search-suggestions-system](https://github.com/Dhruvi0708/Leetcode/tree/master/1268-search-suggestions-system) |
 ## Data Stream
 |  |
 | ------- |
@@ -220,4 +225,8 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
+## Trie
+|  |
+| ------- |
+| [1268-search-suggestions-system](https://github.com/Dhruvi0708/Leetcode/tree/master/1268-search-suggestions-system) |
 <!---LeetCode Topics End-->
