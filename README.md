@@ -203,6 +203,7 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Dhruvi0708/Leetcode/tree/master/0078-subsets) |
+| [0693-binary-number-with-alternating-bits](https://github.com/Dhruvi0708/Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
 ## Greedy
 |  |
 | ------- |
