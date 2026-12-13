@@ -164,6 +164,7 @@ My accepted Java solutions for LeetCode problems.
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/Dhruvi0708/Leetcode/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1268-search-suggestions-system](https://github.com/Dhruvi0708/Leetcode/tree/master/1268-search-suggestions-system) |
 | [1436-destination-city](https://github.com/Dhruvi0708/Leetcode/tree/master/1436-destination-city) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/Dhruvi0708/Leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -233,4 +234,12 @@ My accepted Java solutions for LeetCode problems.
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [1268-search-suggestions-system](https://github.com/Dhruvi0708/Leetcode/tree/master/1268-search-suggestions-system) |
+## Recursion
+|  |
+| ------- |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/Dhruvi0708/Leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
+## Simulation
+|  |
+| ------- |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/Dhruvi0708/Leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 <!---LeetCode Topics End-->
