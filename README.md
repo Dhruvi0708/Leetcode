@@ -221,6 +221,7 @@ My accepted Java solutions for LeetCode problems.
 | [0137-single-number-ii](https://github.com/Dhruvi0708/Leetcode/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/Dhruvi0708/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/Dhruvi0708/Leetcode/tree/master/0342-power-of-four) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Dhruvi0708/Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
 ## Greedy
 |  |
@@ -232,6 +233,7 @@ My accepted Java solutions for LeetCode problems.
 | ------- |
 | [0009-palindrome-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/Dhruvi0708/Leetcode/tree/master/0342-power-of-four) |
 ## Trie
 |  |
 | ------- |
@@ -240,6 +242,7 @@ My accepted Java solutions for LeetCode problems.
 ## Recursion
 |  |
 | ------- |
+| [0342-power-of-four](https://github.com/Dhruvi0708/Leetcode/tree/master/0342-power-of-four) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Dhruvi0708/Leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 ## Simulation
 |  |
