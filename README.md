@@ -230,6 +230,7 @@ My accepted Java solutions for LeetCode problems.
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
 ## Trie
 |  |
