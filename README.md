@@ -224,6 +224,7 @@ My accepted Java solutions for LeetCode problems.
 | [0342-power-of-four](https://github.com/Dhruvi0708/Leetcode/tree/master/0342-power-of-four) |
 | [0461-hamming-distance](https://github.com/Dhruvi0708/Leetcode/tree/master/0461-hamming-distance) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Dhruvi0708/Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/Dhruvi0708/Leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Greedy
 |  |
 | ------- |
