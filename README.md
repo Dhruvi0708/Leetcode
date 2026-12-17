@@ -222,6 +222,7 @@ My accepted Java solutions for LeetCode problems.
 | [0191-number-of-1-bits](https://github.com/Dhruvi0708/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Dhruvi0708/Leetcode/tree/master/0342-power-of-four) |
+| [0461-hamming-distance](https://github.com/Dhruvi0708/Leetcode/tree/master/0461-hamming-distance) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Dhruvi0708/Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
 ## Greedy
 |  |
