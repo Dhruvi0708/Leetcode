@@ -233,6 +233,7 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0009-palindrome-number) |
+| [0258-add-digits](https://github.com/Dhruvi0708/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Dhruvi0708/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Dhruvi0708/Leetcode/tree/master/0342-power-of-four) |
@@ -250,5 +251,10 @@ My accepted Java solutions for LeetCode problems.
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Dhruvi0708/Leetcode/tree/master/0258-add-digits) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Dhruvi0708/Leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Dhruvi0708/Leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
