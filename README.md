@@ -68,6 +68,7 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Dhruvi0708/Leetcode/tree/master/0127-word-ladder) |
+| [0202-happy-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0202-happy-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
@@ -234,6 +235,7 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0009-palindrome-number) |
+| [0202-happy-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/Dhruvi0708/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Dhruvi0708/Leetcode/tree/master/0326-power-of-three) |
@@ -258,4 +260,12 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Dhruvi0708/Leetcode/tree/master/0258-add-digits) |
+## Two Pointers
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0202-happy-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
