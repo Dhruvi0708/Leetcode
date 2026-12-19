@@ -164,6 +164,7 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Dhruvi0708/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0058-length-of-last-word](https://github.com/Dhruvi0708/Leetcode/tree/master/0058-length-of-last-word) |
 | [0127-word-ladder](https://github.com/Dhruvi0708/Leetcode/tree/master/0127-word-ladder) |
 | [0208-implement-trie-prefix-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
