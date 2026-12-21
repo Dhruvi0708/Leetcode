@@ -102,6 +102,7 @@ My accepted Java solutions for LeetCode problems.
 | [0055-jump-game](https://github.com/Dhruvi0708/Leetcode/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/Dhruvi0708/Leetcode/tree/master/0078-subsets) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0119-pascals-triangle-ii](https://github.com/Dhruvi0708/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0137-single-number-ii](https://github.com/Dhruvi0708/Leetcode/tree/master/0137-single-number-ii) |
 | [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
@@ -182,6 +183,7 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Dhruvi0708/Leetcode/tree/master/0055-jump-game) |
+| [0119-pascals-triangle-ii](https://github.com/Dhruvi0708/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0435-non-overlapping-intervals](https://github.com/Dhruvi0708/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Dhruvi0708/Leetcode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Shortest Path
