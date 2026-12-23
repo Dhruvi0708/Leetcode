@@ -170,6 +170,7 @@ My accepted Java solutions for LeetCode problems.
 | [0058-length-of-last-word](https://github.com/Dhruvi0708/Leetcode/tree/master/0058-length-of-last-word) |
 | [0127-word-ladder](https://github.com/Dhruvi0708/Leetcode/tree/master/0127-word-ladder) |
 | [0168-excel-sheet-column-title](https://github.com/Dhruvi0708/Leetcode/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/Dhruvi0708/Leetcode/tree/master/1061-lexicographically-smallest-equivalent-string) |
@@ -249,6 +250,7 @@ My accepted Java solutions for LeetCode problems.
 | [0013-roman-to-integer](https://github.com/Dhruvi0708/Leetcode/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/Dhruvi0708/Leetcode/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Dhruvi0708/Leetcode/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/Dhruvi0708/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
