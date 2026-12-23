@@ -183,6 +183,7 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Dhruvi0708/Leetcode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/Dhruvi0708/Leetcode/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/Dhruvi0708/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0435-non-overlapping-intervals](https://github.com/Dhruvi0708/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Dhruvi0708/Leetcode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -245,6 +246,7 @@ My accepted Java solutions for LeetCode problems.
 | ------- |
 | [0009-palindrome-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Dhruvi0708/Leetcode/tree/master/0013-roman-to-integer) |
+| [0070-climbing-stairs](https://github.com/Dhruvi0708/Leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/Dhruvi0708/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
@@ -296,4 +298,8 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Dhruvi0708/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Dhruvi0708/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
