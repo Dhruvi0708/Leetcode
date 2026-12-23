@@ -306,4 +306,8 @@ My accepted Java solutions for LeetCode problems.
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Dhruvi0708/Leetcode/tree/master/0070-climbing-stairs) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Dhruvi0708/Leetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
