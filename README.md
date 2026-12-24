@@ -72,6 +72,7 @@ My accepted Java solutions for LeetCode problems.
 | [0202-happy-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Dhruvi0708/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [0217-contains-duplicate](https://github.com/Dhruvi0708/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dhruvi0708/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -80,6 +81,7 @@ My accepted Java solutions for LeetCode problems.
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/Dhruvi0708/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
 | [0435-non-overlapping-intervals](https://github.com/Dhruvi0708/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0721-accounts-merge](https://github.com/Dhruvi0708/Leetcode/tree/master/0721-accounts-merge) |
@@ -106,6 +108,7 @@ My accepted Java solutions for LeetCode problems.
 | [0119-pascals-triangle-ii](https://github.com/Dhruvi0708/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0137-single-number-ii](https://github.com/Dhruvi0708/Leetcode/tree/master/0137-single-number-ii) |
 | [0200-number-of-islands](https://github.com/Dhruvi0708/Leetcode/tree/master/0200-number-of-islands) |
+| [0217-contains-duplicate](https://github.com/Dhruvi0708/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Dhruvi0708/Leetcode/tree/master/0268-missing-number) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Dhruvi0708/Leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Dhruvi0708/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
